@@ -33,6 +33,12 @@ This project was created to practice frontend development and improve my skills 
 ```text
 Login_page/
 │
+├── assets/
+│   ├── images/
+│   │   ├── preview.png
+│   │   └── avtar.png
+│   └── icons/
+│
 ├── index.html
 ├── style.css
 ├── script.js
